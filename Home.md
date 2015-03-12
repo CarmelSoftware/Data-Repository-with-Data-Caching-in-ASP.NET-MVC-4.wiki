@@ -5,12 +5,12 @@ In this repository we hold the C# code to create a Data Repository with Data Cac
 
 Some snapshots of the finished application:
 
-![Index](http://s2.subirimagenes.com/imagen/previo/thump_9319826repositoryindex.png)
+![Index](http://s2.subirimagenes.com/imagen/9319826repositoryindex.png)
 
-![CREATE](http://s2.subirimagenes.com/imagen/previo/thump_9319827repositorycreate.png)
+![CREATE](http://s2.subirimagenes.com/imagen/9319827repositorycreate.png)
 
-![REPOSITORY DETAILS](http://s2.subirimagenes.com/imagen/previo/thump_9319829repositorydetails.png)
+![REPOSITORY DETAILS](http://s2.subirimagenes.com/imagen/9319829repositorydetails.png)
 
-![REPOSITORY EDIT](http://s2.subirimagenes.com/imagen/previo/thump_9319830repositoryedit.png)
+![REPOSITORY EDIT](http://s2.subirimagenes.com/imagen/9319830repositoryedit.png)
 
-![REPOSITORY DELETE](http://s2.subirimagenes.com/imagen/previo/thump_9319831repositorydelete.png)
+![REPOSITORY DELETE](http://s2.subirimagenes.com/imagen/9319831repositorydelete.png)
