@@ -7,10 +7,10 @@ Some snapshots of the finished application:
 
 ![Index](http://s2.subirimagenes.com/imagen/previo/thump_9319826repositoryindex.png)
 
-![Index](http://s2.subirimagenes.com/imagen/previo/thump_9319826repositoryindex.png)
+![CREATE](http://s2.subirimagenes.com/imagen/previo/thump_9319827repositorycreate.png)
 
-![Index](http://s2.subirimagenes.com/imagen/previo/thump_9319826repositoryindex.png)
+![REPOSITORY DETAILS](http://s2.subirimagenes.com/imagen/previo/thump_9319829repositorydetails.png)
 
-![Index](http://s2.subirimagenes.com/imagen/previo/thump_9319826repositoryindex.png)
+![REPOSITORY EDIT](http://s2.subirimagenes.com/imagen/previo/thump_9319830repositoryedit.png)
 
-![Index](http://s2.subirimagenes.com/imagen/previo/thump_9319826repositoryindex.png)
+![REPOSITORY DELETE](http://s2.subirimagenes.com/imagen/previo/thump_9319831repositorydelete.png)
