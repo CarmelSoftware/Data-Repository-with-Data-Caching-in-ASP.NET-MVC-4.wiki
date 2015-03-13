@@ -10,7 +10,7 @@ Some snapshots of the finished application:
 ![CREATE](http://s2.subirimagenes.com/imagen/9319827repositorycreate.png)
 
 ![REPOSITORY DETAILS](http://s2.subirimagenes.com/imagen/9319829repositorydetails.png)
-
+ 
 ![REPOSITORY EDIT](http://s2.subirimagenes.com/imagen/9319830repositoryedit.png)
 
 ![REPOSITORY DELETE](http://s2.subirimagenes.com/imagen/9319831repositorydelete.png)
