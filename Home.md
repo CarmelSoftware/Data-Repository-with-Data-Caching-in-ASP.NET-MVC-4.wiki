@@ -1,7 +1,11 @@
 Welcome to the Data Repository with Data Caching in ASP.NET MVC 4 wiki!
  By Carmel Schvartzman
 
-In this repository we hold the C# code to create a Data Repository with Data Caching support in ASP.NET MVC 4. This Data Repository implements the Repository Pattern , and cache in memory and persist in the database the application data. The Repository will fetch the data from database ONLY IF IT'S NOT AVAILABLE IN MEMORY.
+In this repository we hold the C# code to create a Data Repository with Data Caching support in ASP.NET MVC 4,
+and is the code companion for the following step-by-step Tutorial:
+[http://themvcclub.blogspot.co.il/2013/12/how-to-create-data-repository-with-caching-ASPNET-MVC.html](http://themvcclub.blogspot.co.il/2013/12/how-to-create-data-repository-with-caching-ASPNET-MVC.html)
+
+ This Data Repository implements the Repository Pattern , and cache in memory and persist in the database the application data. The Repository will fetch the data from database ONLY IF IT'S NOT AVAILABLE IN MEMORY.
 [http://themvcclub.blogspot.co.il/](http://themvcclub.blogspot.co.il/)
 Some snapshots of the finished application:
 
